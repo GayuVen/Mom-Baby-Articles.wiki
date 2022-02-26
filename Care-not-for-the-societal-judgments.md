@@ -45,7 +45,8 @@ While the doctors advise us to exclusively breastfeed/formula-feed our babies fo
 
 Elders never miss a chance to monitor the way we feed our babies. While the parenting educators emphasize that our babies know their appetite and hence force-feeding or distraction feeding is not advisable, the elders in our home will be discontented with our approach. Perhaps, a baby’s weight gain is all that matters to them. It is hard for them to take in the fact that not all babies can be as chubby as Johnson & Johnson’s baby.   
 
-### Note to Mom’s: Don’t quantify your baby’s appetite by the number of idly’s/chapatti’s they eat and don’t expect your baby to finish his/her bowl always. Perhaps, you tend to eat more when you are hungry and eat less when you are partially full. This is applicable to our babies as well. 
+### Note to Mom’s 
+Don’t quantify your baby’s appetite by the number of idly’s/chapatti’s they eat and don’t expect your baby to finish his/her bowl always. Perhaps, you tend to eat more when you are hungry and eat less when you are partially full. This is applicable to our babies as well. 
 
 ![](https://github.com/GayuVen/Mom-Baby-Articles/blob/main/Picture6.png)
 
