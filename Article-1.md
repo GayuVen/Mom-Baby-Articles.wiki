@@ -1,6 +1,6 @@
 # Care not for the societal judgments
 
-‘Freeze there sweetie, you’re not supposed to go further!’ 
+‘Freeze there sweetie, you’re not supposed to go further!’. 
 
 It is almost the trillionth time I’m trying to stop my one-year-old from reaching the dustbin. With a witty smile on her face, she proceeds even faster to accomplish her mission.
 
