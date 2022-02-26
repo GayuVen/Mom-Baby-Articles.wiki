@@ -65,7 +65,9 @@ Extended breastfeeding is common these days for it always soothes your baby in a
 ## Our babies – Our Saviors
 
 Dear Mommies, 
+
 There is no harm in practicing the age-old methods or elder's parenting advice if it is worthwhile. Above all, it is always better to follow your instinct; a mama’s instinct can never go wrong.
+
 Requesting you to stay unaffected by the societal judgments and to stay on your track is a cakewalk; the reality is always harsh though. Sooner or later, we will fall for these comments, judgments and become prey to stress. At that stage, our babies become our teachers. Remember their carefree attitude? The more you stop them from doing something, the more carefree they become and continue doing it. After all, society always has a million things to say, let’s crack it wise!
 
 
