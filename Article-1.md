@@ -52,7 +52,7 @@ Don’t quantify your baby’s appetite by the number of idly’s/chapatti’s t
 
 ## Achieving Milestones
 
-While it is a great moment for us to see our babies crawling, sitting, walking, talking, etc., society’s curiosity on whether our baby has reached a milestone induces unnecessary stress in us. Every baby is unique and takes his/her own time to achieve the milestones, let’s not rush them to satisfy the thirst of our impatient society. 
+While it is a great moment for us to see our baby crawling, sitting, walking, talking, etc., society’s curiosity on whether our baby has reached a milestone induces unnecessary stress in us. Every baby is unique and takes his/her own time to achieve the milestones, let’s not rush them to satisfy the thirst of our impatient society. 
 
 ![](https://github.com/GayuVen/Mom-Baby-Articles/blob/main/Picture7.png)
 
