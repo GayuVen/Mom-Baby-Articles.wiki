@@ -58,7 +58,7 @@ While it is a great moment for us to see our babies crawling, sitting, walking, 
 
 ## Extended Breastfeeding
 
-Extended breastfeeding is common these days for it always soothes your baby in addition to providing essential nutrients. Though there is a lack of facilities for breastfeeding in public places, many moms endorse the fact that it proves beneficial to them as well as their babies. 
+Extended breastfeeding is common these days for it always soothes your baby in addition to providing essential nutrients. Though there is a lack of facility for breastfeeding in public places, many moms endorse the fact that it proves beneficial to them as well as their babies. 
 
 ![](https://github.com/GayuVen/Mom-Baby-Articles/blob/main/Picture8.png)
 
