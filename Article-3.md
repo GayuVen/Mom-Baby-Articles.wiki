@@ -1,3 +1,5 @@
+# A Perfectionist Working Mom - Not a Failure, But a Lesson 
+
 Tina Fey right said, “I think every working mom probably feels the same thing: You go through big chunks of time where you're just thinking, 'This is impossible — oh, this is impossible.’ And then you just keep going and keep going, and you sort of do the impossible.”
 
 Years back had you questioned me ‘Would you work after having a baby?’, I would have instantly replied ‘Nope, I would be a stay-at-home mum to take care of the kiddo’. Certainly, our perspectives evolve over time and so did mine.
